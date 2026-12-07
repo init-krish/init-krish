@@ -1,0 +1,34 @@
+# Draws the contribution calendar as a gold 3D chart with stats (contributions, stars, languages, and a radar of
+# commits, pull requests, reviews and issues), in dark and light versions, once a day.
+name: contributions
+
+on:
+  schedule:
+    - cron: "41 0 * * *"
+  workflow_dispatch:
+  push:
+    paths: [.github/profile-3d.json, .github/workflows/contrib.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d.json
+      - name: Commit if the chart changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib
+          if ! git diff --cached --quiet; then
+            git commit -m "Contributions: daily chart"
+            git push
+          fi
