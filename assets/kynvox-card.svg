@@ -19,8 +19,8 @@
 <rect width="1200" height="300" rx="18" fill="url(#k1)"/>
 <rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#d4a03c" stroke-opacity=".35"/>
 <g transform="translate(74 74) scale(1.0)">
-  <g class="spin"><ellipse rx="26" ry="10" fill="none" stroke="#e8c468" stroke-width="2.2" transform="rotate(-35)"/></g>
-  <g class="spin rev"><ellipse rx="26" ry="10" fill="none" stroke="#e8c468" stroke-width="2.2" transform="rotate(35)"/></g>
+  <ellipse rx="26" ry="10" fill="none" stroke="#e8c468" stroke-width="2.2" transform="rotate(-35)"/>
+  <ellipse rx="26" ry="10" fill="none" stroke="#e8c468" stroke-width="2.2" transform="rotate(35)"/>
   <circle r="5" fill="#e8855a"/><circle r="9" fill="#e8855a" opacity=".25" class="pulse"/>
 </g>
 <text x="120" y="84" style="font: 600 34px Georgia, 'Times New Roman', serif" fill="#f0ebe0">Kynvox</text>
