@@ -27,9 +27,9 @@ Kynvox gives Claude Code, Cursor and the other AI coding agents on a project one
 
 ### Other work
 
+- **[OpenRig](https://openrig.tech)**: free AI that fits your computer. It matches a computer to the free models that run on it and lists free credits and checked install guides. AI workers draft the posts, but code re-opens every source page and refuses any claim whose exact quote is missing, and nothing goes live without a signature from a key only I hold.
 - **[CommentGuard](https://github.com/init-krish/commentguard)**: self-hosted comment moderation. A FastAPI service, a Chrome extension and the [`commentguard-sdk`](https://www.npmjs.com/package/commentguard-sdk) package, with a swappable model and a Perspective-compatible API.
-- **[PopPrep](https://github.com/init-krish/popprep)**: AI mock interviews with on-device proctoring and a skill-gap map.
-- **[Clipboard AI Assistant](https://github.com/init-krish/clipboard-ai-assistant)**: a desktop assistant for Windows, macOS and Linux on Groq models, with key pooling and rate-limit failover.
+- **[PopPrep](https://popprep.vercel.app)** ([code](https://github.com/init-krish/popprep)): AI mock interviews for campus placements, with on-device proctoring and a skill-gap map.
 
 ### Writing
 
@@ -39,6 +39,13 @@ Kynvox gives Claude Code, Cursor and the other AI coding agents on a project one
 - [Spec first: agree what to build before your AI agent writes code](https://kynvox.in/blog/spec-first-with-ai-coding-agents/) · 2026-12-07
 - [How to run Claude Code and Cursor on the same repo without them stepping on each other](https://kynvox.in/blog/claude-code-and-cursor-on-one-repo/) · 2026-11-22
 <!-- writing ends -->
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/contrib-dark.svg">
+  <img src="profile-3d-contrib/contrib-light.svg" alt="My GitHub contributions over the last year, with totals, languages and a radar of commits, pull requests, reviews and issues" width="100%">
+</picture>
 
 <br>
 
